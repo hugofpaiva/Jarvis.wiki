@@ -16,6 +16,10 @@ The project started in 2017 and has been active repeatedly. It currently has ove
 
 ### How important is it?
 
+With the growth of processing power, new ways of using computers were emerging. The human being has always had the ambition to have a personal assistant and Siri, Google Assistance, among others, are the result of this ambition. However, they are proprietary tools that a normal programmer cannot contribute and learn from.
+
+Jarvis solves this by being an open source personal assistant, allowing anyone to learn, collaborate and use it in their daily lives.
+
 ### What is it good for? 
 
 The main objective of the project is to be a simple personal assistant for Linux, MacOS and Windows which works on the command line and is built using the power of open source, following the major standards of the _Python_ programming language such as _PEP 8_.
