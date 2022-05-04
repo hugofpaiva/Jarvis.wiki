@@ -6,7 +6,7 @@ A Personal Assistant for Linux, MacOS and Windows
 
 Jarvis is a simple personal assistant for Linux, MacOS and Windows which works on the command line. He can talk to you if you enable his voice. He can tell you the weather, he can find restaurants and other places near you. He can do some great stuff for you.
 
-Jarvis is written in Python and features are easily added through plugins. These may be modified using the decorators `@alias`, `@require` and `@complete` and are defined with the decorator `@plugin`, always declared last.
+Jarvis is written in _Python_ and features are easily added through plugins. These may be modified using the decorators `@alias`, `@require` and `@complete` and are defined with the decorator `@plugin`, always declared last.
 
 ### How alive is the project?
 
@@ -18,7 +18,11 @@ The project started in 2017 and has been active repeatedly. It currently has ove
 
 ### What is it good for? 
 
+The main objective of the project is to be a simple personal assistant for Linux, MacOS and Windows which works on the command line and is built using the power of open source, following the major standards of the _Python_ programming language such as _PEP 8_.
+
 ### What are the technologies involved (programming languages, libraries, desktop vs web-based, etc.)?
+
+Jarvis is built using _Python_ and it's a command line application. It uses several Python libraries that are managed and installed using _pip_.
 
 ### Is the project in a development phase or maintenance/evolution phase?
 
