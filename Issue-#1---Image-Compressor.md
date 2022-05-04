@@ -1,8 +1,6 @@
 source code files. List the names of the files and code fragments, directly and indirectly, involved with the issue.
 design of the fix. Do a straightforward UML diagram that helps in illustrating how you plan to fix the issue. You may use one or all UML diagrams (classes, sequence, states, etc.)
 
-fix source code. Describe the code you wrote to fix the issue, packaging as a patch file.
-
 # Add Image Compression to Jarvis
 
 ## The Issue
