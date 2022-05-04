@@ -10,6 +10,10 @@ Jarvis is written in Python and features are easily added through plugins. These
 
 ### How alive is the project?
 
+The project started in 2017 and has been active repeatedly. It currently has over 2k starts on Github and 175 contributors. To date, it has 451 merged pull requests and over 300 closed issues.
+
+<img width="900" alt="Screenshot 2022-05-04 at 12 25 18" src="https://user-images.githubusercontent.com/44342122/166672412-26bef6ca-a2ac-49d2-8bd1-fc2e72d791c1.png">
+
 ### How important is it?
 
 ### What is it good for? 
