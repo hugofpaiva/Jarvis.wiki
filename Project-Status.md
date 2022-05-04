@@ -23,3 +23,5 @@ The project started in 2017 and has been active repeatedly. It currently has ove
 ### Is the project in a development phase or maintenance/evolution phase?
 
 ### Are there many issues to fix?
+
+Besides some lack of documentation and some minor bugs, the project does not have many issues to fix. There are however many new features that Jarvis can easily support that are not yet even though to have issues created.
