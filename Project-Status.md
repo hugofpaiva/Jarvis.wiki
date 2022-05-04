@@ -30,6 +30,8 @@ Jarvis is built using _Python_ and it's a command line application. It uses seve
 
 ### Is the project in a development phase or maintenance/evolution phase?
 
+Although there is no documented planning of the development of Jarvis, the base project is built and quite solid, continuing to accept new features, in addition to corrections in the existing software. Therefore, Jarvis is in the evolution phase, continuing to evolve progressively over time.
+
 ### Are there many issues to fix?
 
 Besides some lack of documentation and some minor bugs, the project does not have many issues to fix. There are however many new features that Jarvis can easily support that are not yet even though to have issues created.
