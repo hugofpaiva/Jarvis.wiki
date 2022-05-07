@@ -5,7 +5,7 @@ design of the fix. Do a straightforward UML diagram that helps in illustrating h
 
 ## The Issue
 
-The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/940). When the issue was submitted, Jarvis wasn't able to compress images. Therefore, with this issue we try to add this new functionality to the project, in which the user submits a image or a folder of images, and is capable to compress them.
+The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/940). When the issue was submitted, `Jarvis` wasn't able to **compress images**. Therefore, with this issue we try to add this new functionality to the project, in which the user submits a image or a folder of images, and is capable to compress them.
 
 ## Requirements
 
@@ -16,17 +16,17 @@ The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/940). 
 
 ## Source Code Files
 
-To add this new functionality that was lacking in the Jarvis project, the following files were added:
-* jarviscli/plugins/imgcompressor.py that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/plugins/imgcompressor.py).
+To add this new functionality that was lacking in the `Jarvis` project, the following files were added:
+* `jarviscli/plugins/imgcompressor.py` that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/plugins/imgcompressor.py).
     * This file adds the new functionality using a plugin methodology.
-* jarviscli/tests/test_imgcompressor.py that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/tests/test_imgcompressor.py).
-    * One of the project directives was to test all the code that was submitted to the repository. That's something mandatory in order to submit code, and is something that improves considerably maintainability through time.
+* `jarviscli/tests/test_imgcompressor.py` that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/tests/test_imgcompressor.py).
+    * One of the project directives was to test all the code that was submitted to the repository. That's something mandatory in order to submit code, and is something that improves considerably maintainability throughout time.
 
 ## Source Code Fix
 
 In this section we will explain in detail how the improvement was accomplished.
 
-Firstly, to allow users to compress images we used an image python library called [Pillow](https://pillow.readthedocs.io/en/stable/). This library provides a submodule by the name of [Image](https://pillow.readthedocs.io/en/stable/reference/Image.html) that provides an api that provides various operations. One of them is to reduce an image size.
+Firstly, to allow users to compress images we used an image python library called [Pillow](https://pillow.readthedocs.io/en/stable/). This library provides a submodule by the name of [Image](https://pillow.readthedocs.io/en/stable/reference/Image.html) that provides an API that provides various operations. One of them is to reduce an image size.
 
 The method that is responsible for the image reduction is shown below.
 
