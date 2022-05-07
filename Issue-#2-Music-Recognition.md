@@ -2,7 +2,7 @@
 
 ## The Issue
 
-The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/945). When the issue was submitted, Jarvis wasn't able to recognize songs. Therefore, with this issue we try to add this new functionality to the project, in which the user's microphone records the song during a brief amount of time and after some processing displays information about it.
+The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/945). This issue comes to solve a gap in the `Jarvis` project, it being the fact that `Jarvis` wasn't able to recognize songs. Therefore, with this issue we try to add this new functionality to the project, in which the user's microphone records the song during a brief amount of time and after some processing displays information about it.
 
 ## Requirements
 
@@ -12,16 +12,15 @@ The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/945). 
 
 ## Source Code Files
 
-To add this new functionality that was lacking in the Jarvis project, the following files were added:
-* jarviscli/plugins/music_recognition.py that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/plugins/music_recognition.py).
+The functionality required that the following files were added:
+* `jarviscli/plugins/music_recognition.py` that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/plugins/music_recognition.py).
     * This file adds the new functionality using a plugin methodology.
-* jarviscli/tests/test_music_recognition.py that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/tests/test_music_recognition.py).
-    * One of the project directives was to test all the code that was submitted to the repository. That's something mandatory in order to submit code, and is something that improves considerably maintainability through time.
+* `jarviscli/tests/test_music_recognition.py` that can be found at [link](https://github.com/sukeesh/Jarvis/blob/master/jarviscli/tests/test_music_recognition.py).
+    * This file contains the tests that help in the maintainability of the project.
 
 ## Source Code Fix
 
-In this section we will explain in detail how the improvement was accomplished.
-
+The current section explains in more detail how the improvement was made.
 
 The core of this functionality is the [Shazamio](https://github.com/dotX12/ShazamIO)library. This library uses the [Shazam](https://www.shazam.com/home) API to get information about a snippet of a song. Having the library, it was just a matter of how we would get a stream from the user microphone, and that's what we'll explain below.
 
@@ -57,7 +56,7 @@ The first task is to record a 15 second snippet of the song we want to recognize
 
 Has we can see above, using this method we're able to get a stream of sound retrieved from the selected microphone.
 
-After having the stream, the Shazamio library can be used to retrieve the wanted song. Below we show how that workflow works.
+After having the stream, the `Shazamio` library can be used to retrieve the wanted song. Below we show how that workflow works.
 
 ```python
     async def get_shazam_info(self, jarvis):
@@ -86,7 +85,7 @@ After having the stream, the Shazamio library can be used to retrieve the wanted
                 f"Song Artist: {str(out['track']['subtitle'])}", Fore.GREEN)
 ```
 
-Lastly, if the user wants to listen the last matched music he is able to play the music. The code can be seen in the following peace of code.
+Lastly, if the user wants to listen the last matched music he is able to play the music.
 
 ```python
     def play_last_recorded_sound(self, jarvis):
@@ -101,4 +100,4 @@ Lastly, if the user wants to listen the last matched music he is able to play th
 The code shown above resumes the changes made in order to satisfy the issue.
 
 ## Submit the Fix
-The pull request referent to the fix can be checked at [link](https://github.com/sukeesh/Jarvis/pull/947). After some time, the PR was accepted and received very good feedback from the main repository maintainer.
+The pull request referent to the improvement can be checked at [link](https://github.com/sukeesh/Jarvis/pull/947). After some time, the PR was accepted and received positive feedback from the main repository maintainer.
