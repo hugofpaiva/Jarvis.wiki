@@ -15,6 +15,7 @@ Since this feature includes a compression flow of images that could be an entire
 
 Because of the way the `Jarvis` project is built, it is only needed to add the desired code as a `plugin` to the source code, like the [documentation](https://github.com/sukeesh/Jarvis/blob/master/doc/PLUGINS.md) states. After that, the new plugin is ready to rock and roll.
 
+In an effort to display how the feature works, the following Activity Diagram was created:
 ![issue-1 vpd](https://user-images.githubusercontent.com/44342122/167303759-8a8b38b4-2d79-4c7a-80ce-8e497c8f4027.png)
 
 
