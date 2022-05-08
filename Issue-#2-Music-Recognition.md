@@ -54,7 +54,7 @@ The first task is to record a 15 second snippet of the song we want to recognize
             return self.
 ```
 
-Has we can see above, using this method we're able to get a stream of sound retrieved from the selected microphone.
+As we can see above, using this method we're able to get a stream of sound retrieved from the selected microphone.
 
 After having the stream, the `Shazamio` library can be used to retrieve the wanted song. Below we show how that workflow works.
 
