@@ -22,7 +22,7 @@ The functionality required that the following files were added:
 
 The current section explains in more detail how the improvement was made.
 
-The core of this functionality is the [Shazamio](https://github.com/dotX12/ShazamIO)library. This library uses the [Shazam](https://www.shazam.com/home) API to get information about a snippet of a song. Having the library, it was just a matter of how we would get a stream from the user microphone, and that's what we'll explain below.
+The core of this functionality is the [Shazamio](https://github.com/dotX12/ShazamIO) library. This library uses the [Shazam](https://www.shazam.com/home) API to get information about a snippet of a song. Having the library, it was just a matter of how we would get a stream from the user microphone, and that's what we'll explain below.
 
 The first task is to record a 15 second snippet of the song we want to recognize. The code that accomplishes that is shown below.
 
