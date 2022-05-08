@@ -11,6 +11,13 @@ The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/940). 
 
 ## Design of the Fix
 
+Since this feature includes a compression flow of images that could be an entire project itself, we started to search for alternatives already working that could be used to do the compression. The image python package called [Pillow](https://pillow.readthedocs.io/en/stable/), already used in the project, was found to be a good choice and the group decided to use it.
+
+Because of the way the `Jarvis` project is built, it is only needed to add the desired code as a `plugin` to the source code, like the [documentation](https://github.com/sukeesh/Jarvis/blob/master/doc/PLUGINS.md) states. After that, the new plugin is ready to rock and roll.
+
+![issue-1 vpd](https://user-images.githubusercontent.com/44342122/167303759-8a8b38b4-2d79-4c7a-80ce-8e497c8f4027.png)
+
+
 ## Source Code Files
 
 To add this new functionality that was lacking in the `Jarvis` project, the following files were added:
@@ -23,7 +30,7 @@ To add this new functionality that was lacking in the `Jarvis` project, the foll
 
 In this section we will explain in detail how the improvement was accomplished.
 
-Firstly, to allow users to compress images we used an image python library called [Pillow](https://pillow.readthedocs.io/en/stable/). This library provides a submodule by the name of [Image](https://pillow.readthedocs.io/en/stable/reference/Image.html) that provides an API that provides various operations. One of them is to reduce an image size.
+Firstly, to allow users to compress images we used an image python package called [Pillow](https://pillow.readthedocs.io/en/stable/). This package provides a submodule by the name of [Image](https://pillow.readthedocs.io/en/stable/reference/Image.html) that provides an API that provides various operations. One of them is to reduce an image size.
 
 The method that is responsible for the image reduction is shown below.
 
