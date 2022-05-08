@@ -11,7 +11,7 @@ The issue can be found at [link](https://github.com/sukeesh/Jarvis/issues/940). 
 
 ## Design of the Fix
 
-Since this feature includes a compression flow of images that could be an entire project itself, we started to search for alternatives already working that could be used to do the compression. The image python package called [Pillow](https://pillow.readthedocs.io/en/stable/), already used in the project, was found to be a good choice and the group decided to use it.
+Since this feature includes a compression flow of images that could be an entire project itself, we started to search for alternatives already working that could be used to do the compression. The image python package called [Pillow](https://pillow.readthedocs.io/en/stable/), already used in the project, was found to be a good choice.
 
 Because of the way the `Jarvis` project is built, it is only needed to add the desired code as a `plugin` to the source code, like the [documentation](https://github.com/sukeesh/Jarvis/blob/master/doc/PLUGINS.md) states. After that, the new plugin is ready to rock and roll.
 
